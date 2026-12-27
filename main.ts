@@ -4,7 +4,7 @@ import { join } from 'node:path';
 const line =
   "At 99%, I retired your download undefeated; champions quit while they're ahead, and so do I.";
 
-if (line.length > 180 || line.includes('\n')) {
+if (line !== line.trim() || line.length > 180 || line.includes('\n')) {
   throw new Error(`line must be one line of at most 180 characters, got ${line.length}`);
 }
 
